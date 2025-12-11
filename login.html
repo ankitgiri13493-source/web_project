@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Login</h1>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="trainers.html">Trainers</a>
+    <a href="schedule.html">Class Schedule</a>
+    <a href="membership.html">Membership</a>
+    <a href="login.html">Login</a>
+</nav>
+
+<div class="container">
+    <h2>Login to Your Account</h2>
+
+    <form onsubmit="return validateLogin()">
+        <label>Email:</label><br>
+        <input type="text" id="email"><br><br>
+
+        <label>Password:</label><br>
+        <input type="password" id="password"><br><br>
+
+        <button type="submit">Login</button>
+    </form>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
